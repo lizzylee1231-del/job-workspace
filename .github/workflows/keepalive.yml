@@ -8,5 +8,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -fsS "https://ibkclshcwtvhplyygufc.supabase.co/rest/v1/items?select=id&limit=1" \
-            -H "apikey: sb_publishable_jyS0R1FImB3MXuXyRfRxOA_r6r-vYqG" > /dev/null
+          curl -fsS "https://unuyrxieoykwrgpklahu.supabase.co/rest/v1/items?select=id&limit=1" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVudXlyeGllb3lrd3JncGtsYWh1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0NTgyNTYsImV4cCI6MjA5ODAzNDI1Nn0.C448IlcU2Yna_iL3QPIuALQlzj9Wx-sUr4AUYqMsrQ0" > /dev/null
