@@ -267,8 +267,8 @@ const fmtDT=s=>s?s.replace("T"," "):"";
 const toast=m=>{const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,1800)};
 
 /* ---------- storage: Supabase (owner) or in-page demo data ---------- */
-const SB_URL="https://ibkclshcwtvhplyygufc.supabase.co";
-const SB_KEY="sb_publishable_jyS0R1FImB3MXuXyRfRxOA_r6r-vYqG";
+const SB_URL="https://unuyrxieoykwrgpklahu.supabase.co";
+const SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVudXlyeGllb3lrd3JncGtsYWh1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0NTgyNTYsImV4cCI6MjA5ODAzNDI1Nn0.C448IlcU2Yna_iL3QPIuALQlzj9Wx-sUr4AUYqMsrQ0";
 const sb=window.supabase.createClient(SB_URL,SB_KEY);
 const HOME=location.origin+location.pathname;
 const COLS=["apps","reviews","offers"];let USER=null,DEMO=false;
